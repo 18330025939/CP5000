@@ -1,0 +1,14 @@
+/*****************************************************************/
+Demo application of mutil thread access to SMBUS on c264 platform
+/****************************************************************/
+
+setp1: Copy the used execution program to the bin file. 
+       eg: bpwd_tst hwm pmbus ....
+
+setp2: Execute the make instruction in the current path.
+       make
+
+setp3:  Run the c264_demo program in the bin file.
+        cd ./bin
+        ./smbus_test
+

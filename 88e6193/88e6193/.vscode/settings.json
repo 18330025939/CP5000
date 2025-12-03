@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "sfp_trasr.h": "c",
+        "stdint.h": "c",
+        "ioaccess.h": "c"
+    }
+}

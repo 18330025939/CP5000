@@ -1,0 +1,7 @@
+
+cd ./src
+make 
+
+/*The optical ports on the LB-2522 panel are from left to right and from top to bottom,
+ except for the four optical ports directly out of the CPU */
+./sfp_trasr //
